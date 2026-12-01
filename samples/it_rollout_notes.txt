@@ -1,1 +1,10 @@
-
+Project: Mobile Device Management Rollout (synthetic)
+Start: 2026-05-04
+- Kickoff meeting (3d)
+- Vendor selection: 10 days, after Kickoff meeting
+- Contract signing 5 days following vendor selection
+- Tenant setup, 4 days, once contract signing
+- SSO integration - 8d, requires tenant setup
+- Pilot with 100 users - 2 weeks, after SSO integration
+- Training content - 6 days, after kickoff meeting
+- Full rollout - 3 weeks, after pilot with 100 users and training content
