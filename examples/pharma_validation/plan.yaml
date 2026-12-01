@@ -1,0 +1,59 @@
+# Generated from notes. REVIEW BEFORE TRUSTING: edit and re-run plan_blueprint on this file.
+project:
+  name: LIMS Validation (synthetic)
+  start: '2026-04-06'
+tasks:
+- id: T1
+  name: Validation plan
+  duration: 5.0
+  category: scope
+  depends_on: []
+- id: T2
+  name: Requirements spec
+  duration: 8.0
+  category: scope
+  depends_on:
+  - T1
+- id: T3
+  name: Risk assessment
+  duration: 4.0
+  category: general
+  depends_on:
+  - T2
+- id: T4
+  name: Test protocol authoring
+  duration: 10.0
+  category: testing
+  depends_on:
+  - T2
+  - T3
+- id: T5
+  name: QA review of protocols
+  duration: 5.0
+  category: regulatory
+  depends_on:
+  - T4
+- id: T6
+  name: Test execution
+  duration: 10.0
+  category: testing
+  depends_on:
+  - T5
+- id: T7
+  name: Deviation resolution
+  duration: 5.0
+  category: general
+  depends_on:
+  - T6
+- id: T8
+  name: Summary report
+  duration: 3.0
+  category: general
+  depends_on:
+  - T7
+- id: T9
+  name: QA release decision
+  duration: 2.0
+  category: regulatory
+  depends_on:
+  - T8
