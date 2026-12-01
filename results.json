@@ -1,0 +1,175 @@
+{
+  "project": "Mobile Device Management Rollout (synthetic)",
+  "planned_working_days": 55.0,
+  "planned_finish": "2026-07-17",
+  "critical_path": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T8"
+  ],
+  "parallel_critical_tasks": 0,
+  "monte_carlo": {
+    "iterations": 10000,
+    "seed": 42,
+    "p50": 62.24857501269081,
+    "p80": 64.96865759226837,
+    "p90": 66.43273907618598,
+    "mean": 62.375365429914126,
+    "prob_meet_plan": 0.0014
+  },
+  "failure_points": [
+    {
+      "task_id": "T8",
+      "name": "Full rollout",
+      "owner": "Unassigned",
+      "category": "change",
+      "likelihood": 0.5422,
+      "criticality": 1.0,
+      "expected_delay_days": 2.108637136497254,
+      "severity": "High",
+      "drivers": [
+        "On the longest path in 100% of simulations",
+        "54% chance of running >10% over its 15-day plan",
+        "Expected overrun 2.1 days"
+      ],
+      "recommendations": [
+        "Start stakeholder engagement and training scheduling well before go-live.",
+        "Track readiness (not just attendance) with a go/no-go checklist."
+      ]
+    },
+    {
+      "task_id": "T2",
+      "name": "Vendor selection",
+      "owner": "Unassigned",
+      "category": "vendor",
+      "likelihood": 0.5393,
+      "criticality": 1.0,
+      "expected_delay_days": 1.4011159804395057,
+      "severity": "Medium",
+      "drivers": [
+        "On the longest path in 100% of simulations",
+        "54% chance of running >10% over its 10-day plan",
+        "Expected overrun 1.4 days"
+      ],
+      "recommendations": [
+        "Put a dated deliverable and an escalation contact in the vendor contract or SOW.",
+        "Start the vendor-facing work early on a parallel track; do not leave it as a late serial dependency."
+      ]
+    },
+    {
+      "task_id": "T6",
+      "name": "Pilot with 100 users",
+      "owner": "Unassigned",
+      "category": "general",
+      "likelihood": 0.5352,
+      "criticality": 1.0,
+      "expected_delay_days": 1.3898720835866307,
+      "severity": "Medium",
+      "drivers": [
+        "On the longest path in 100% of simulations",
+        "54% chance of running >10% over its 10-day plan",
+        "Expected overrun 1.4 days"
+      ],
+      "recommendations": [
+        "Break the task into sub-deliverables with owners and daily visibility.",
+        "Add an explicit contingency buffer for this task instead of padding the whole plan."
+      ]
+    },
+    {
+      "task_id": "T5",
+      "name": "SSO integration",
+      "owner": "Unassigned",
+      "category": "integration",
+      "likelihood": 0.5303,
+      "criticality": 1.0,
+      "expected_delay_days": 1.1101795900160893,
+      "severity": "Medium",
+      "drivers": [
+        "On the longest path in 100% of simulations",
+        "53% chance of running >10% over its 8-day plan",
+        "Expected overrun 1.1 days"
+      ],
+      "recommendations": [
+        "Prove the interface with a thin end-to-end spike before committing the full build.",
+        "Freeze interface contracts early and assign one named integration owner."
+      ]
+    },
+    {
+      "task_id": "T3",
+      "name": "Contract signing",
+      "owner": "Unassigned",
+      "category": "vendor",
+      "likelihood": 0.5396,
+      "criticality": 1.0,
+      "expected_delay_days": 0.6986857261411099,
+      "severity": "Low",
+      "drivers": [
+        "On the longest path in 100% of simulations",
+        "54% chance of running >10% over its 5-day plan",
+        "Expected overrun 0.7 days"
+      ],
+      "recommendations": [
+        "Put a dated deliverable and an escalation contact in the vendor contract or SOW.",
+        "Start the vendor-facing work early on a parallel track; do not leave it as a late serial dependency."
+      ]
+    },
+    {
+      "task_id": "T4",
+      "name": "Tenant setup",
+      "owner": "Unassigned",
+      "category": "general",
+      "likelihood": 0.5364,
+      "criticality": 1.0,
+      "expected_delay_days": 0.5551777102313616,
+      "severity": "Low",
+      "drivers": [
+        "On the longest path in 100% of simulations",
+        "54% chance of running >10% over its 4-day plan",
+        "Expected overrun 0.6 days"
+      ],
+      "recommendations": [
+        "Break the task into sub-deliverables with owners and daily visibility.",
+        "Add an explicit contingency buffer for this task instead of padding the whole plan."
+      ]
+    },
+    {
+      "task_id": "T1",
+      "name": "Kickoff meeting",
+      "owner": "Unassigned",
+      "category": "general",
+      "likelihood": 0.5296,
+      "criticality": 1.0,
+      "expected_delay_days": 0.4129083342886436,
+      "severity": "Low",
+      "drivers": [
+        "On the longest path in 100% of simulations",
+        "53% chance of running >10% over its 3-day plan",
+        "Expected overrun 0.4 days"
+      ],
+      "recommendations": [
+        "Break the task into sub-deliverables with owners and daily visibility.",
+        "Add an explicit contingency buffer for this task instead of padding the whole plan."
+      ]
+    }
+  ],
+  "structural_flags": [
+    {
+      "kind": "Long critical task",
+      "tasks": [
+        "T8"
+      ],
+      "detail": "A single critical task spans >20% of the project, so slippage is invisible until late.",
+      "recommendation": "Split into milestones with weekly evidence of progress."
+    },
+    {
+      "kind": "Plan date is below P50",
+      "tasks": [],
+      "detail": "Only <1% of simulations finish within the deterministic plan of 55 working days; P80 is 65.",
+      "recommendation": "Commit externally to the P80 date (~65 working days) and hold the difference as explicit contingency."
+    }
+  ]
+}
