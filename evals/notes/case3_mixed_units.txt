@@ -1,0 +1,7 @@
+Project: Data Platform Migration (synthetic)
+* Environment setup, 1 week
+* API design - 5 days
+* Build integration layer, 3 weeks, requires environment setup and API design
+* Data migration trial: 2 wks, depends on build integration layer
+* Security review, 4d, after API design
+* Go-live readiness check - 2d - after data migration trial and security review
