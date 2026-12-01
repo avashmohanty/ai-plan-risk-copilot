@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-plan-risk-copilot"
+version = "0.1.0"
+description = "Messy project notes in; validated plan, Monte Carlo risk analysis and a number-grounded executive summary out."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Avash Mohanty"}]
+dependencies = [
+  "project-plan-blueprint @ git+https://github.com/avashmohanty/project-plan-blueprint.git@main",
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+plan-copilot = "plan_copilot.__main__:main"
+
+[tool.setuptools]
+packages = ["plan_copilot"]
+
+# Created by Avash Mohanty, 2026
